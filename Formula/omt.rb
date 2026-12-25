@@ -1,28 +1,28 @@
 class Omt < Formula
   desc "Ready-made tuios setup for agent-native engineering"
   homepage "https://github.com/chloe-codes1/oh-my-tuios"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/chloe-codes1/oh-my-tuios/releases/download/v0.1.0/omt-aarch64-apple-darwin.tar.gz"
-      sha256 "67d5e9413f4819fa80e11ac32cabaf2a62ccdf2e9452e1f35318f6afb14219ba"
+      url "https://github.com/chloe-codes1/oh-my-tuios/releases/download/v0.1.1/omt-aarch64-apple-darwin.tar.gz"
+      sha256 "af0032038603accebc623cc2acfd86f152e4d5776ba4747a97a15c9cdc600b8b"
     end
     on_intel do
-      url "https://github.com/chloe-codes1/oh-my-tuios/releases/download/v0.1.0/omt-x86_64-apple-darwin.tar.gz"
-      sha256 "e73831f24ac40635ca84cc0896e384cd3fd5681801d425d0344eeb8e6db2cf29"
+      url "https://github.com/chloe-codes1/oh-my-tuios/releases/download/v0.1.1/omt-x86_64-apple-darwin.tar.gz"
+      sha256 "4335916795a0ddb5cc2d893e2485ba85b7a8af586e3db90fad83c84cffcabdaa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/chloe-codes1/oh-my-tuios/releases/download/v0.1.0/omt-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9226c9692f7bf988f0ae393765699e942331555dad13d3d5c1cda9080d3632f7"
+      url "https://github.com/chloe-codes1/oh-my-tuios/releases/download/v0.1.1/omt-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "99cbd88d3cba9e10d327be856adb1b76d86be1df2edef6b75fbd8272678b25e5"
     end
     on_intel do
-      url "https://github.com/chloe-codes1/oh-my-tuios/releases/download/v0.1.0/omt-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "840e74401f4a5e7835f17534a6a084106ade38260ae36cd15d3d7f6241c3a326"
+      url "https://github.com/chloe-codes1/oh-my-tuios/releases/download/v0.1.1/omt-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "76245b4975df24654bd30338966a53288901a39a16092ed24616ed7a3803ea0a"
     end
   end
 
